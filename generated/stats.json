@@ -2,66 +2,66 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-04T14:43:18.476571+00:00",
-  "repos_owned_total": 150,
-  "repos_owned_non_fork": 115,
-  "repos_private": 66,
+  "generated_at_utc": "2026-12-05T15:31:19.379410+00:00",
+  "repos_owned_total": 151,
+  "repos_owned_non_fork": 116,
+  "repos_private": 67,
   "stars_earned": 768,
-  "commits_last_year": 4927,
-  "contributions_last_year": 16239,
-  "prs_total": 4867,
-  "issues_total": 2551,
-  "contributed_repos_last_year": 16,
+  "commits_last_year": 4923,
+  "contributions_last_year": 16521,
+  "prs_total": 4878,
+  "issues_total": 2552,
+  "contributed_repos_last_year": 15,
   "streak": {
-    "current": 320,
+    "current": 321,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-04",
-    "longest": 320,
+    "current_end": "2026-12-05",
+    "longest": 321,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-04",
-    "active_days": 1543,
-    "total_contributions": 24513
+    "longest_end": "2026-12-05",
+    "active_days": 1544,
+    "total_contributions": 24812
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 131812753,
-      "percent": 75.7
+      "bytes": 131865530,
+      "percent": 73.91
     },
     {
       "name": "Python",
-      "bytes": 22255382,
-      "percent": 12.78
+      "bytes": 26190762,
+      "percent": 14.68
     },
     {
       "name": "JavaScript",
-      "bytes": 9766172,
+      "bytes": 10014075,
       "percent": 5.61
     },
     {
       "name": "HTML",
-      "bytes": 3724162,
-      "percent": 2.14
+      "bytes": 3725035,
+      "percent": 2.09
     },
     {
       "name": "C++",
       "bytes": 2765583,
-      "percent": 1.59
+      "percent": 1.55
     },
     {
       "name": "TeX",
       "bytes": 1525953,
-      "percent": 0.88
+      "percent": 0.86
     },
     {
       "name": "CSS",
       "bytes": 704630,
-      "percent": 0.4
+      "percent": 0.39
     },
     {
       "name": "Shell",
-      "bytes": 625485,
-      "percent": 0.36
+      "bytes": 625862,
+      "percent": 0.35
     },
     {
       "name": "Fluent",
@@ -75,13 +75,13 @@
     },
     {
       "name": "Swift",
-      "bytes": 170895,
+      "bytes": 171137,
       "percent": 0.1
     },
     {
       "name": "SCSS",
-      "bytes": 110281,
-      "percent": 0.06
+      "bytes": 156651,
+      "percent": 0.09
     }
   ]
 }
