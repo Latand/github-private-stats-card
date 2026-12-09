@@ -2,66 +2,66 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-08T18:10:26.166171+00:00",
+  "generated_at_utc": "2026-12-09T20:44:24.009677+00:00",
   "repos_owned_total": 152,
   "repos_owned_non_fork": 117,
   "repos_private": 68,
   "stars_earned": 765,
-  "commits_last_year": 4879,
-  "contributions_last_year": 16726,
-  "prs_total": 4933,
+  "commits_last_year": 4897,
+  "contributions_last_year": 16947,
+  "prs_total": 4963,
   "issues_total": 2561,
   "contributed_repos_last_year": 15,
   "streak": {
-    "current": 324,
+    "current": 325,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-08",
-    "longest": 324,
+    "current_end": "2026-12-09",
+    "longest": 325,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-08",
-    "active_days": 1547,
-    "total_contributions": 25043
+    "longest_end": "2026-12-09",
+    "active_days": 1548,
+    "total_contributions": 25277
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 132985328,
-      "percent": 73.02
+      "bytes": 133308078,
+      "percent": 72.72
     },
     {
       "name": "Python",
-      "bytes": 27635209,
-      "percent": 15.17
+      "bytes": 28446118,
+      "percent": 15.52
     },
     {
       "name": "JavaScript",
-      "bytes": 10987665,
-      "percent": 6.03
+      "bytes": 10996009,
+      "percent": 6.0
     },
     {
       "name": "HTML",
       "bytes": 3899756,
-      "percent": 2.14
+      "percent": 2.13
     },
     {
       "name": "C++",
       "bytes": 2765583,
-      "percent": 1.52
+      "percent": 1.51
     },
     {
       "name": "TeX",
       "bytes": 1525953,
-      "percent": 0.84
+      "percent": 0.83
     },
     {
       "name": "CSS",
       "bytes": 704662,
-      "percent": 0.39
+      "percent": 0.38
     },
     {
       "name": "Shell",
-      "bytes": 629479,
-      "percent": 0.35
+      "bytes": 630688,
+      "percent": 0.34
     },
     {
       "name": "Fluent",
@@ -80,7 +80,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 156651,
+      "bytes": 158623,
       "percent": 0.09
     }
   ]
