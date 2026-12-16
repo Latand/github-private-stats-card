@@ -2,51 +2,51 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-15T01:25:51.897012+00:00",
+  "generated_at_utc": "2026-12-16T02:14:04.603908+00:00",
   "repos_owned_total": 153,
   "repos_owned_non_fork": 118,
   "repos_private": 68,
   "stars_earned": 767,
-  "commits_last_year": 4938,
-  "contributions_last_year": 17276,
-  "prs_total": 5022,
-  "issues_total": 2569,
+  "commits_last_year": 4944,
+  "contributions_last_year": 17312,
+  "prs_total": 5030,
+  "issues_total": 2570,
   "contributed_repos_last_year": 16,
   "streak": {
-    "current": 330,
+    "current": 332,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-14",
-    "longest": 330,
+    "current_end": "2026-12-16",
+    "longest": 332,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-14",
-    "active_days": 1553,
-    "total_contributions": 25642
+    "longest_end": "2026-12-16",
+    "active_days": 1555,
+    "total_contributions": 25692
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 135079262,
-      "percent": 72.61
+      "bytes": 135370058,
+      "percent": 72.66
     },
     {
       "name": "Python",
       "bytes": 29223113,
-      "percent": 15.71
+      "percent": 15.68
     },
     {
       "name": "JavaScript",
       "bytes": 11035274,
-      "percent": 5.93
+      "percent": 5.92
     },
     {
       "name": "HTML",
       "bytes": 3994190,
-      "percent": 2.15
+      "percent": 2.14
     },
     {
       "name": "C++",
       "bytes": 2765583,
-      "percent": 1.49
+      "percent": 1.48
     },
     {
       "name": "TeX",
