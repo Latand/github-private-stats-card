@@ -2,51 +2,51 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-20T12:20:39.138530+00:00",
+  "generated_at_utc": "2026-12-21T15:02:48.394414+00:00",
   "repos_owned_total": 153,
   "repos_owned_non_fork": 118,
   "repos_private": 68,
   "stars_earned": 767,
-  "commits_last_year": 5049,
-  "contributions_last_year": 17692,
-  "prs_total": 5093,
+  "commits_last_year": 5074,
+  "contributions_last_year": 17782,
+  "prs_total": 5108,
   "issues_total": 2571,
   "contributed_repos_last_year": 16,
   "streak": {
-    "current": 336,
+    "current": 337,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-20",
-    "longest": 336,
+    "current_end": "2026-12-21",
+    "longest": 337,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-20",
-    "active_days": 1559,
-    "total_contributions": 26108
+    "longest_end": "2026-12-21",
+    "active_days": 1560,
+    "total_contributions": 26202
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 138241021,
-      "percent": 72.92
+      "bytes": 138938605,
+      "percent": 72.96
     },
     {
       "name": "Python",
-      "bytes": 29568860,
-      "percent": 15.6
+      "bytes": 29728211,
+      "percent": 15.61
     },
     {
       "name": "JavaScript",
       "bytes": 11056932,
-      "percent": 5.83
+      "percent": 5.81
     },
     {
       "name": "HTML",
       "bytes": 3995740,
-      "percent": 2.11
+      "percent": 2.1
     },
     {
       "name": "C++",
       "bytes": 2765583,
-      "percent": 1.46
+      "percent": 1.45
     },
     {
       "name": "TeX",
@@ -55,12 +55,12 @@
     },
     {
       "name": "CSS",
-      "bytes": 708796,
+      "bytes": 705308,
       "percent": 0.37
     },
     {
       "name": "Shell",
-      "bytes": 658181,
+      "bytes": 658205,
       "percent": 0.35
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 174721,
+      "bytes": 176623,
       "percent": 0.09
     },
     {
