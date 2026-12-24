@@ -2,51 +2,51 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-23T13:38:19.692148+00:00",
+  "generated_at_utc": "2026-12-24T13:43:23.587907+00:00",
   "repos_owned_total": 153,
   "repos_owned_non_fork": 118,
   "repos_private": 68,
   "stars_earned": 767,
-  "commits_last_year": 5089,
-  "contributions_last_year": 17943,
-  "prs_total": 5132,
+  "commits_last_year": 5100,
+  "contributions_last_year": 18016,
+  "prs_total": 5164,
   "issues_total": 2571,
   "contributed_repos_last_year": 16,
   "streak": {
-    "current": 339,
+    "current": 340,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-23",
-    "longest": 339,
+    "current_end": "2026-12-24",
+    "longest": 340,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-23",
-    "active_days": 1562,
-    "total_contributions": 26393
+    "longest_end": "2026-12-24",
+    "active_days": 1563,
+    "total_contributions": 26489
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 139794494,
-      "percent": 72.65
+      "bytes": 140908578,
+      "percent": 72.73
     },
     {
       "name": "Python",
-      "bytes": 30845078,
-      "percent": 16.03
+      "bytes": 31070260,
+      "percent": 16.04
     },
     {
       "name": "JavaScript",
-      "bytes": 11015083,
-      "percent": 5.72
+      "bytes": 11015685,
+      "percent": 5.69
     },
     {
       "name": "HTML",
       "bytes": 3999868,
-      "percent": 2.08
+      "percent": 2.06
     },
     {
       "name": "C++",
       "bytes": 2765583,
-      "percent": 1.44
+      "percent": 1.43
     },
     {
       "name": "TeX",
@@ -55,12 +55,12 @@
     },
     {
       "name": "Shell",
-      "bytes": 703017,
-      "percent": 0.37
+      "bytes": 703044,
+      "percent": 0.36
     },
     {
       "name": "CSS",
-      "bytes": 682979,
+      "bytes": 684723,
       "percent": 0.35
     },
     {
@@ -75,7 +75,7 @@
     },
     {
       "name": "SCSS",
-      "bytes": 176623,
+      "bytes": 177181,
       "percent": 0.09
     },
     {
