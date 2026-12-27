@@ -2,56 +2,56 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-26T12:53:25.056569+00:00",
-  "repos_owned_total": 154,
-  "repos_owned_non_fork": 119,
+  "generated_at_utc": "2026-12-27T13:04:10.299738+00:00",
+  "repos_owned_total": 156,
+  "repos_owned_non_fork": 121,
   "repos_private": 68,
   "stars_earned": 767,
-  "commits_last_year": 5401,
-  "contributions_last_year": 18581,
-  "prs_total": 5201,
+  "commits_last_year": 5503,
+  "contributions_last_year": 18783,
+  "prs_total": 5211,
   "issues_total": 2571,
-  "contributed_repos_last_year": 17,
+  "contributed_repos_last_year": 19,
   "streak": {
-    "current": 342,
+    "current": 343,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-26",
-    "longest": 342,
+    "current_end": "2026-12-27",
+    "longest": 343,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-26",
-    "active_days": 1565,
-    "total_contributions": 27063
+    "longest_end": "2026-12-27",
+    "active_days": 1566,
+    "total_contributions": 27265
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 145196487,
-      "percent": 72.77
+      "bytes": 145825212,
+      "percent": 71.96
     },
     {
       "name": "Python",
-      "bytes": 32101640,
-      "percent": 16.09
+      "bytes": 32569448,
+      "percent": 16.07
     },
     {
       "name": "JavaScript",
-      "bytes": 11014203,
-      "percent": 5.52
+      "bytes": 11393467,
+      "percent": 5.62
     },
     {
       "name": "HTML",
-      "bytes": 4406727,
-      "percent": 2.21
+      "bytes": 6060265,
+      "percent": 2.99
     },
     {
       "name": "C++",
       "bytes": 2765583,
-      "percent": 1.39
+      "percent": 1.36
     },
     {
       "name": "TeX",
       "bytes": 1525953,
-      "percent": 0.76
+      "percent": 0.75
     },
     {
       "name": "CSS",
@@ -66,7 +66,7 @@
     {
       "name": "Fluent",
       "bytes": 250433,
-      "percent": 0.13
+      "percent": 0.12
     },
     {
       "name": "Jupyter Notebook",
