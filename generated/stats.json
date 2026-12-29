@@ -2,30 +2,30 @@
   "template_version": "v2",
   "login": "Latand",
   "name": "Kostiantyn Kriuchkov",
-  "generated_at_utc": "2026-12-28T16:26:19.080505+00:00",
+  "generated_at_utc": "2026-12-29T14:59:39.569524+00:00",
   "repos_owned_total": 156,
   "repos_owned_non_fork": 121,
   "repos_private": 68,
   "stars_earned": 767,
-  "commits_last_year": 5739,
-  "contributions_last_year": 19118,
-  "prs_total": 5247,
+  "commits_last_year": 5740,
+  "contributions_last_year": 19206,
+  "prs_total": 5273,
   "issues_total": 2571,
   "contributed_repos_last_year": 19,
   "streak": {
-    "current": 344,
+    "current": 345,
     "current_start": "2026-01-19",
-    "current_end": "2026-12-28",
-    "longest": 344,
+    "current_end": "2026-12-29",
+    "longest": 345,
     "longest_start": "2026-01-19",
-    "longest_end": "2026-12-28",
-    "active_days": 1567,
-    "total_contributions": 27600
+    "longest_end": "2026-12-29",
+    "active_days": 1568,
+    "total_contributions": 27704
   },
   "languages_top": [
     {
       "name": "TypeScript",
-      "bytes": 147163547,
+      "bytes": 147166756,
       "percent": 71.93
     },
     {
